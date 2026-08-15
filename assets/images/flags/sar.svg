@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <path fill="#007a3d" d="M0 0h640v480H0z"/>
+  <g fill="#fff" transform="translate(140, 150)">
+    <text x="180" y="60" font-family="'Segoe UI', Tahoma, sans-serif" font-size="44" font-weight="bold" text-anchor="middle">لا إله إلا الله</text>
+    <text x="180" y="110" font-family="'Segoe UI', Tahoma, sans-serif" font-size="34" font-weight="bold" text-anchor="middle">محمد رسول الله</text>
+    <path d="M60 140h240l-20-10 20-10H60z"/>
+  </g>
+</svg>
